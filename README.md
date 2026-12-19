@@ -1,4 +1,13 @@
 # AI Object Detection and Tracking
+## Live Demo
+
+Try the deployed application here:
+
+[AI Object Detection and Tracking – Live App](https://codealphaobjectdetectiontracking-3qburqtcqxhnubghrskjsg.streamlit.app/)
+
+## GitHub Repository
+
+[View Source Code on GitHub](https://github.com/marmansajjad123-eng/CodeAlpha_ObjectDetectionTracking)
 
 ## Project Overview
 AI Object Detection and Tracking is a computer vision application developed using Python, YOLO, OpenCV, and Streamlit. It detects and tracks multiple objects in uploaded videos using artificial intelligence.
